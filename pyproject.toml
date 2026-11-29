@@ -1,0 +1,4 @@
+[project]
+name = "xrpy7app"
+version = "1.0.0"
+dependencies = ["q7kit @ git+https://github.com/nothariharan/xr-py7-lib"]
